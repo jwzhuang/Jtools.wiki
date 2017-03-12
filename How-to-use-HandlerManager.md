@@ -1,8 +1,8 @@
 Activity:
 ```@Override
     protected void onResume() {
-        HandlerManager.shared().resume();
         super.onResume();
+        HandlerManager.shared().resume();
     }
 
     @Override
